@@ -1,0 +1,10 @@
+# Artefactos de compilación de Zephyr (se regeneran con west build)
+build/
+*.uf2
+
+# Python (herramientas de prueba)
+__pycache__/
+*.pyc
+
+# Sistema
+.DS_Store
