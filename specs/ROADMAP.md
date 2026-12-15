@@ -57,3 +57,11 @@ Cada etapa (`002-…`, `003-…`) seguirá el mismo patrón que `001-mvp`:
 - Evidencias de banco versionadas (`captures/*.log`,
   `tests/RESULTS.md`) con veredicto por criterio antes de dar la etapa
   por cerrada; un commit por etapa en GitHub.
+- Al cerrar una etapa (veredicto PASS en `tests/RESULTS.md` y evidencias
+  ya commiteadas): crear el tag anotado con el nombre de la etapa sobre
+  el commit del veredicto (`001-mvp`, `002-calibracion`,
+  `003-led-zonas`) y **subirlo expresamente** con
+  `git push origin <etapa>`, verificando con
+  `git ls-remote --tags origin`. Los tags son inmutables: una
+  corrección posterior genera un commit nuevo y un tag patch
+  (`001-mvp.1`), nunca se mueve el tag existente.
