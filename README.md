@@ -10,6 +10,7 @@ autónomas y compilables, cada una con su especificación y su app.
 sensor-aparcamiento/
 ├── specs/                  # documentación del proyecto
 │   ├── CONSTITUTION.md     # decisiones de arquitectura v1
+│   ├── ROADMAP.md          # alcance final (laboratorio) y etapas previstas
 │   └── 001-mvp/            # etapa 1: lectura del sensor en consola
 │       ├── SPEC.md
 │       ├── PLAN.md
@@ -32,6 +33,9 @@ sensor-aparcamiento/
   Detalle y veredictos en `001-mvp/tests/RESULTS.md`.
 - Siguiente etapa prevista tras cerrar 001: **calibración** tensión→cm
   con las capturas de distancias conocidas.
+- **Alcance final: solo laboratorio**, con un único sensor y aviso por
+  LED (sin buzzer, sin multi-sensor ni vehículo) — ver
+  [`specs/ROADMAP.md`](specs/ROADMAP.md).
 
 ## Compilar y probar (sin hardware)
 

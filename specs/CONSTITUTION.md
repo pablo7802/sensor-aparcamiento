@@ -1,6 +1,6 @@
 # Constitución — Sensor de aparcamiento con SHARP 2Y0A21
 
-**Estado:** Aprobada v1 · 2026-12-15
+**Estado:** Aprobada v1.1 · 2026-12-15
 **Plataforma:** Raspberry Pi Pico (RP2040) + Zephyr RTOS + C
 **Sensor:** SHARP 2Y0A21 F 4X B (versión analógica GP2Y0A21YK0F)
 
@@ -259,8 +259,15 @@ GP26/GP27/GP28, carcasa y comportamiento ante lluvia/suciedad y blancos
 reales (otros coches, paredes, peatones). Nada de ello se anticipa en el
 código de v1 más allá de dejar la conversión y las zonas parametrizadas.
 
+> **Actualización de alcance (2026-12-15):** por decisión posterior, esa
+> v2 de vehículo **no se implementará**. El proyecto final es un
+> prototipo de laboratorio con un único sensor y aviso únicamente por
+> LED; las etapas previstas (002 calibración y 003 LED por zonas) y lo
+> descartado expresamente están en [`ROADMAP.md`](ROADMAP.md).
+
 ## 10. Registro de cambios
 
 | Versión | Fecha | Cambio |
 |---|---|---|
 | v1 | 2026-12-15 | Constitución inicial: Pico RP2040, 1 SHARP en banco, USB 5 V, LED + telemetría serie |
+| v1.1 | 2026-12-15 | Alcance final acotado a laboratorio (1 sensor, aviso por LED): descartada la v2 de vehículo del §9; ver `ROADMAP.md` |
